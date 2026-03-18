@@ -1,0 +1,5 @@
+PlantVillage/
+*.h5
+*.keras
+__pycache__/
+.idea/
