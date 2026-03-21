@@ -27,3 +27,9 @@ The model is trained on the **PlantVillage dataset** and can classify the follow
 * **Machine Learning:** TensorFlow, Keras
 * **Computer Vision:** OpenCV / PIL (Pillow), NumPy
 * **GUI Framework:** CustomTkinter
+
+## 📸 App Screenshots
+
+| Dashboard Overview | Disease Detection | UI Themes |
+| :---: | :---: | :---: |
+| ![Screen 1](screenshots/Screenshot1.png) | ![Screen 2](screenshots/Screenshot2.png) | ![Screen 3](screenshots/Screenshot3.png) |
